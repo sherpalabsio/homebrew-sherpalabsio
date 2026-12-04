@@ -4,8 +4,8 @@
 class LocalSherpa < Formula
   desc "Define folder specific aliases, functions and variables in your shell"
   homepage "https://github.com/SherpaLabsIO/local_sherpa"
-  url "https://github.com/sherpalabsio/local_sherpa/releases/download/v0.2.2/local_sherpa_0.2.2.tar.gz"
-  sha256 "863a907ec5b369812bb44d53e4e546648c9fc9a58dfcc3f3c15d7c9776e1f4d7"
+  url "https://github.com/sherpalabsio/local_sherpa/releases/download/v0.3.0/local_sherpa_0.3.0.tar.gz"
+  sha256 "c3569196ae5939c6e8f8fed94d8f821ef521e398dfabbd3a7689d815f291ec10"
   head "https://github.com/SherpaLabsIO/local_sherpa.git", branch: "main"
 
   def install
